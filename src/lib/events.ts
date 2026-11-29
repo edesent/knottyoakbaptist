@@ -24,13 +24,6 @@ export async function getEvents(): Promise<ChurchEvent[]> {
       description: "We need your help! Come lend a hand getting the church ready for winter.",
     },
     {
-      title: "Pies & Praise Service",
-      when: "Wednesday, November 25 · 6:00 PM",
-      dayLabel: "25",
-      dateLabel: "Nov",
-      description: "A Thanksgiving eve service of praise. Bring your favorite pie!",
-    },
-    {
       title: "Love Feast",
       when: "Sunday, December 6",
       dayLabel: "6",
