@@ -40,45 +40,16 @@ export default function Welcome() {
 
             <div className="mt-8 space-y-5 text-lg text-ink-body leading-relaxed max-w-2xl">
               <p>
-                As the pastor of Knotty Oak Baptist Church, I want to welcome you
-                to our church. Our church is a place where you&rsquo;ll find real
-                belonging, a family that loves God and loves one another.
+                I first walked in here as a teenager who had never been to
+                church. I didn&rsquo;t have it figured out, and nobody expected
+                me to. They treated me like I already belonged. Over time I came
+                to trust them. The way they lived made me listen to what they
+                believed, and that&rsquo;s how I came to trust Jesus. It changed
+                everything for me, and now I get to pastor the same church.
               </p>
               <p>
-                This church took in a lost teenager with no church background and
-                loved him like he belonged. That teenager was me. I was empty,
-                lost, had no direction and no idea what I was missing.
-              </p>
-              <p>
-                A childhood friend invited me to a teen game night at Knotty
-                Oak Baptist Church. I met some awesome people and made some friends that night.
-                Eventually I went to a Sunday morning service and found the people
-                there to be very friendly. Very sincere. Something was different
-                about them, different than anything I had ever experienced. There was
-                warmth. There was real happiness. And I walked away with a sense of
-                belonging, even though these people barely knew me.
-              </p>
-              <p>
-                I started coming sporadically. But each time I walked through the
-                door I saw that same warmth and sincerity, and because of that there
-                was trust. I began to really listen to what was being preached from
-                the pulpit. The way these people lived brought credibility to the
-                message. Eventually I came to know Christ.
-              </p>
-              <p>
-                The Lord took me and completely redirected my life. I grew in my
-                faith, felt God calling me into ministry, and went to Bible college.
-                When I graduated I came back home to serve in the very place where
-                God had transformed my life. Started as a volunteer, joined the
-                staff, and in 2023 became the pastor. That still humbles me. I
-                can&rsquo;t believe I get to pastor in the very place that changed
-                my life and minister to the people and the town I grew up in. I am
-                so blessed and privileged to have this opportunity.
-              </p>
-              <p>
-                So wherever you&rsquo;re coming from, you are welcome here.
-                That&rsquo;s what Jesus does. He changes lives. And this is a place
-                where you&rsquo;ll find him.
+                If you&rsquo;re looking for somewhere to belong, or you have
+                questions about God, you&rsquo;re welcome here.
               </p>
             </div>
 
