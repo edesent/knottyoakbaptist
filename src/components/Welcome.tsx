@@ -42,10 +42,12 @@ export default function Welcome() {
               <p>
                 I first walked in here as a teenager who had never been to
                 church. I didn&rsquo;t have it figured out, and nobody expected
-                me to. They treated me like I already belonged. Over time I came
-                to trust them. The way they lived made me listen to what they
-                believed, and that&rsquo;s how I came to trust Jesus. It changed
-                everything for me, and now I get to pastor the same church.
+                me to. They treated me like I already belonged. The more I
+                watched them, the more I could see they were real. Nobody was
+                putting on a show. That made me take what they believed
+                seriously, and I wanted what they had. That&rsquo;s how I came
+                to Jesus. It changed everything for me, and now I get to pastor
+                the same church that loved me.
               </p>
               <p>
                 If you&rsquo;re looking for somewhere to belong, or you have
