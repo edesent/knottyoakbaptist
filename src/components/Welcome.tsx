@@ -50,8 +50,9 @@ export default function Welcome() {
                 the same church that loved me.
               </p>
               <p>
-                If you&rsquo;re looking for somewhere to belong, or you have
-                questions about God, you&rsquo;re welcome here.
+                Jesus changed my life, and He can change yours. If you&rsquo;re
+                looking for somewhere to belong, or you have questions about
+                God, come see for yourself.
               </p>
             </div>
 
