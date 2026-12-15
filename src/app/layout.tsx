@@ -50,9 +50,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: `${SITE_NAME} — Coventry, RI`,
+    title: `${SITE_NAME} | Coventry, RI`,
     description:
-      "A warm Independent Baptist church in the heart of Coventry, RI. Speaking the truth in love — all are welcome.",
+      "Independent Baptist church in Coventry, RI. Everyone is welcome.",
     url: SITE_URL,
     type: "website",
     locale: "en_US",
