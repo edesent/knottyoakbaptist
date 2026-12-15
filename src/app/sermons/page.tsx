@@ -159,7 +159,7 @@ export default async function SermonsPage() {
               We&rsquo;d love to see you Sunday.
             </h2>
             <p className="mt-6 text-forest-100/80 text-lg leading-relaxed">
-              Streaming is a gift, but the gathered church is a greater one.
+              Watching online is good. Being here in person is better.
               First-time visitors, please use the second parking lot.
             </p>
             <div className="mt-10">
