@@ -14,12 +14,12 @@ export default function Contact() {
           <div className="max-w-xl w-full">
             <p className="eyebrow text-brass-light">Come See Us</p>
             <h2 className="mt-4 font-serif text-4xl md:text-5xl text-white font-medium leading-tight tracking-tight">
-              We&rsquo;d love to
+              We want to
               <span className="block italic text-brass-light">meet you.</span>
             </h2>
             <p className="mt-6 text-forest-100/80 text-lg leading-relaxed">
-              Whether you have a question, need prayer, or just want to let us know
-              you&rsquo;re planning a visit, we&rsquo;re glad to hear from you.
+              Have a question, need prayer, or planning a visit? Call, text, or
+              send a message.
             </p>
 
             <dl className="mt-10 space-y-6">
