@@ -99,8 +99,8 @@ export default function MissionPage() {
             <div className="text-center max-w-2xl mx-auto mb-16">
               <p className="eyebrow">What We Believe</p>
               <h2 className="mt-4 font-serif text-4xl md:text-5xl text-ink font-medium leading-tight tracking-tight">
-                Core convictions
-                <span className="italic text-forest-800"> that shape us.</span>
+                What matters
+                <span className="italic text-forest-800"> most to us.</span>
               </h2>
             </div>
 
