@@ -140,13 +140,12 @@ export default function MinistriesPage() {
           </div>
           <p className="eyebrow">Life at Knotty Oak</p>
           <h1 className="mt-4 font-serif text-5xl md:text-6xl lg:text-7xl text-ink font-medium leading-[1.05] tracking-tight">
-            Ministries for every
-            <span className="italic text-forest-800"> season of life.</span>
+            Something for
+            <span className="italic text-forest-800"> every age.</span>
           </h1>
           <p className="mt-8 text-lg md:text-xl text-ink-body leading-relaxed max-w-2xl mx-auto">
-            From our youngest children to our seasoned saints, every ministry at
-            Knotty Oak is built around the same two hopes: deeper engagement with
-            God&rsquo;s Word, and richer fellowship with one another.
+            From little kids to grandparents, it all comes back to two things:
+            learning the Bible and spending time together.
           </p>
         </header>
 
