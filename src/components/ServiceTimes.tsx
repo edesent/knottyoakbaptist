@@ -56,8 +56,8 @@ export default function ServiceTimes() {
         <div className="text-center max-w-2xl mx-auto">
           <p className="eyebrow text-brass-light">The Week with Us</p>
           <h2 className="mt-4 font-serif text-4xl md:text-5xl text-white font-medium leading-tight tracking-tight">
-            Meet together,
-            <span className="block italic text-brass-light">open the Word.</span>
+            Come worship
+            <span className="block italic text-brass-light">with us.</span>
           </h2>
 
         </div>
