@@ -119,8 +119,7 @@ const ministries: Ministry[] = [
     title: "Child Evangelism Fellowship",
     meta: "Year-Round",
     description: [
-      "Knotty Oak partners with Child Evangelism Fellowship to reach boys and girls in our community with the Good News of Jesus Christ. Through Good News Clubs, 5-Day Clubs, and Bible-centered teaching, the Gospel is brought right where children are.",
-      "It's one of the most direct ways our church family multiplies its impact — coming alongside CEF workers and supporting the simple, faithful work of teaching children Scripture.",
+      "We work with Child Evangelism Fellowship to tell kids in our town about Jesus through Good News Clubs and 5-Day Clubs. We help and support their workers.",
     ],
     image: "/cef.jpg",
     tone: "forest",
