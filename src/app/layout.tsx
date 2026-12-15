@@ -26,11 +26,11 @@ const OG_IMAGE = "/og-image.svg"; // swap to a 1200x630 JPG once real photos are
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — Independent Baptist Church in Coventry, RI`,
+    default: `${SITE_NAME} | Independent Baptist Church in Coventry, RI`,
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    "A warm, Bible-believing Independent Baptist church in Coventry, Rhode Island. Join Pastor Justin Martin for Sunday worship at 11 AM, Sunday evening at 6 PM, and Thursday at 6 PM. Speaking the truth in love since 1840.",
+    "Independent Baptist church in Coventry, Rhode Island since 1840. Sunday school 10 AM, Sunday morning 11 AM, Sunday night 6 PM, Thursday Bible study and prayer 6 PM.",
   keywords: [
     "Knotty Oak Baptist Church",
     "Baptist church Coventry RI",
