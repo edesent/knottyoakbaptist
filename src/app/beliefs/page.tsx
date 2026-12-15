@@ -145,7 +145,7 @@ const articles: Article[] = [
     points: [
       {
         body: "We believe in the personal, imminent return of Christ, Who will rapture His church prior to the seven-year tribulation period. At the end of the Tribulation, Christ will personally and visibly return, with His saints, to establish His earthly Messianic Kingdom which was promised to the nation of Israel.",
-        refs: "Psalm 89:3-4; Dan. 2:31-45; Zech. 14:4-11; 1 Thess. 1:10, 4:13-18; Titus 2:13; Rev. 3:10, 19:11-16, 20:16",
+        refs: "Psalm 89:3-4; Dan. 2:31-45; Zech. 14:4-11; 1 Thess. 1:10, 4:13-18; Titus 2:13; Rev. 3:10, 19:11-16, 20:1-6",
       },
     ],
   },
