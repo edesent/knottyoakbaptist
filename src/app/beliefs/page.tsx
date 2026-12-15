@@ -275,9 +275,9 @@ export default function BeliefsPage() {
 
         <section className="py-24 md:py-32 bg-forest-950 text-white text-center">
           <div className="max-w-2xl mx-auto px-6">
-            <p className="eyebrow text-brass-light">A People, Not Just a Page</p>
+            <p className="eyebrow text-brass-light">Church Covenant</p>
             <h2 className="mt-4 font-serif text-4xl md:text-5xl font-medium leading-tight tracking-tight">
-              Doctrine lived together.
+              What we believe, and how we live it.
             </h2>
             <p className="mt-6 text-forest-100/80 text-lg leading-relaxed">
               Our Statement of Faith describes what we believe. Our Church
