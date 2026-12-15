@@ -14,27 +14,27 @@ const beliefs = [
   {
     heading: "The Word of God",
     body:
-      "We not only believe the Bible, we seek to make a deep and thorough application of every precept within it. Scripture is our authority for faith and practice.",
+      "We don't just believe the Bible. We try to live all of it. It's our final say on what we believe and how we live.",
   },
   {
     heading: "Evangelism & Discipleship",
     body:
-      "Everything we do should be to the glory of God, with a particular focus on evangelism and discipleship, calling sinners to Christ and building saints up in Him.",
+      "Everything we do should honor God. Most of all, we want to tell people about Jesus and help believers follow Him closer.",
   },
   {
     heading: "Worship From the Heart",
     body:
-      "Our worship is informal and reverent. We sing hymns and spiritual songs. Our preaching and teaching are thorough and practical, meeting believers and seekers where they are.",
+      "Our services are relaxed but reverent. We sing hymns. The preaching comes straight from the Bible and is practical for everyday life.",
   },
   {
-    heading: "Inward Submission, Outward Obedience",
+    heading: "The Heart First",
     body:
-      "We emphasize developing the inner man through the Word of God, knowing that inward submission to Christ is what produces outward obedience.",
+      "God's Word changes a person on the inside first, and then it shows on the outside.",
   },
   {
-    heading: "Growth in the Likeness of Christ",
+    heading: "Becoming More Like Jesus",
     body:
-      "Members of our local body are expected to grow in Christian virtue, the knowledge of the Scriptures, the grace of God, the fruit of the Spirit, and in the likeness of our Lord Jesus Christ.",
+      "We expect our members to keep growing. That means knowing the Bible better, living it better, and becoming more like Jesus.",
   },
 ];
 
