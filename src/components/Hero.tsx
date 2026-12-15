@@ -62,8 +62,7 @@ export default function Hero() {
           </div>
 
           <p className="rise-in delay-400 mt-8 font-serif italic text-white/85 text-xl md:text-2xl leading-relaxed max-w-2xl">
-            &ldquo;A beacon of hope for nearly two centuries, proclaiming the
-            Gospel of the Lord Jesus Christ in the heart of Coventry.&rdquo;
+            We&rsquo;ve been preaching Jesus right here in Coventry since 1840.
           </p>
 
           <div className="rise-in delay-500 mt-10 flex flex-wrap gap-4">
