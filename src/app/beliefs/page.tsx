@@ -224,9 +224,8 @@ export default function BeliefsPage() {
             <span className="block italic text-forest-800">in love.</span>
           </h1>
           <p className="mt-8 text-lg text-ink-body leading-relaxed max-w-2xl mx-auto">
-            The following articles represent the doctrinal convictions of Knotty
-            Oak Baptist Church. All Scripture references are from the King James
-            Bible.
+            This is what our church believes. All Scripture references are from
+            the King James Bible.
           </p>
         </header>
 
