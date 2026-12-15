@@ -91,7 +91,7 @@ export default function ServiceTimes() {
 
         <div className="mt-14 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm">
           <p className="text-forest-100/70">
-            First time joining us? We&rsquo;d love to know you&rsquo;re coming.
+            Coming for the first time? Let us know so we can look for you.
           </p>
           <a
             href="#contact"
