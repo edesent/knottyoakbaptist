@@ -137,8 +137,8 @@ export default function MissionPage() {
               Come and see for yourself.
             </h2>
             <p className="mt-6 text-harbor-100/80 text-lg leading-relaxed">
-              The warmest welcome is the one you experience in person. Join us this
-              Sunday, we&rsquo;d love to meet you.
+              Reading about a church only tells you so much. Come visit on a
+              Sunday and meet us.
             </p>
             <div className="mt-10">
               <a
