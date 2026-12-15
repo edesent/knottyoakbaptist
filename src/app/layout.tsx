@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} — Coventry, RI`,
+    title: `${SITE_NAME} | Coventry, RI`,
     description: "Independent Baptist church in Coventry, RI. Speaking the truth in love.",
     images: [OG_IMAGE],
   },
