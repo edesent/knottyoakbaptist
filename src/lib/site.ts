@@ -36,7 +36,7 @@ export const site = {
   // false when the service is over. This shows a red banner on the homepage.
   live: {
     isLive: false,
-    message: "We're LIVE right now — tap to watch on YouTube",
+    message: "We're live right now. Tap to watch on YouTube.",
     url: "https://www.youtube.com/@KnottyOakBaptistChurch/live",
   },
 
