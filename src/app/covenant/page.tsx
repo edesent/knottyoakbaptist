@@ -83,14 +83,13 @@ export default function CovenantPage() {
 
         <section className="py-24 md:py-32 bg-harbor-950 text-white text-center">
           <div className="max-w-2xl mx-auto px-6">
-            <p className="eyebrow text-brass-light">Walk With Us</p>
+            <p className="eyebrow text-brass-light">Membership</p>
             <h2 className="mt-4 font-serif text-4xl md:text-5xl font-medium leading-tight tracking-tight">
-              A family, by grace.
+              Want to join the church?
             </h2>
             <p className="mt-6 text-harbor-100/80 text-lg leading-relaxed">
-              If you&rsquo;d like to know more about membership, baptism, or what
-              it means to walk with this church family, Pastor Justin would love
-              to talk with you.
+              If you have questions about baptism or becoming a member, give
+              Pastor Justin a call.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <a
