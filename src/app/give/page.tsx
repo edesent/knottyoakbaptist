@@ -67,9 +67,8 @@ export default function GivePage() {
             <div className="bg-paper-warm p-6 rounded-sm">
               <p className="eyebrow text-brass-dark mb-2">In Person</p>
               <p className="text-ink-body leading-relaxed">
-                All are welcome to give in person. Offering plates are available
-                at the back of the sanctuary on top of the sound booth for all
-                those who would like to freely and sacrificially give.
+                You can also give in person. The offering plates are in the back
+                of the church on top of the sound booth.
               </p>
             </div>
           </div>
