@@ -237,12 +237,10 @@ export default function MinistriesPage() {
           <div className="max-w-2xl mx-auto px-6">
             <p className="eyebrow text-brass-light">Come Alongside</p>
             <h2 className="mt-4 font-serif text-4xl md:text-5xl font-medium leading-tight tracking-tight">
-              There&rsquo;s a place for you here.
+              Not sure where to start?
             </h2>
             <p className="mt-6 text-forest-100/80 text-lg leading-relaxed">
-              If you&rsquo;re unsure which ministry to start with, we&rsquo;d love
-              to help. Give Pastor Justin a call — he&rsquo;ll meet you where you
-              are.
+              Give Pastor Justin a call. He&rsquo;ll help you figure it out.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <a
