@@ -29,9 +29,8 @@ export default function GivePage() {
               <span className="italic text-forest-800"> cheerful heart.</span>
             </h1>
             <p className="mt-8 text-lg text-ink-body leading-relaxed max-w-2xl mx-auto">
-              Thank you for partnering with Knotty Oak Baptist Church. Your giving
-              helps us proclaim the Gospel, support ongoing ministry, and serve the
-              Coventry community.
+              Thank you for giving. It helps us preach Jesus, keep the church
+              going, and help people here in Coventry.
             </p>
           </header>
 
