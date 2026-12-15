@@ -32,13 +32,13 @@ export default async function SermonsPage() {
           </div>
           <p className="eyebrow">Sermons & Livestream</p>
           <h1 className="mt-4 font-serif text-5xl md:text-6xl lg:text-7xl text-ink font-medium leading-[1.05] tracking-tight">
-            Sit under the
-            <span className="block italic text-forest-800">preaching of the Word.</span>
+            Watch the
+            <span className="block italic text-forest-800">preaching.</span>
           </h1>
           <p className="mt-8 text-lg text-ink-body leading-relaxed max-w-2xl mx-auto">
             Sunday morning and evening services are streamed live on YouTube and
-            archived here. Whether you&rsquo;re away from church or new to us,
-            you&rsquo;re welcome to listen in.
+            saved here. Missed a Sunday, or want to hear us before you visit?
+            Start here.
           </p>
         </header>
 
