@@ -10,13 +10,13 @@ export default function PrayerCallout() {
         </div>
         <p className="eyebrow text-brass-light">Need Prayer?</p>
         <h2 className="mt-4 font-serif text-4xl md:text-5xl text-white font-medium leading-[1.08] tracking-tight">
-          Whatever you are carrying,
-          <span className="italic text-brass-light"> we want to pray with you.</span>
+          Need prayer?
+          <span className="italic text-brass-light"> We want to pray for you.</span>
         </h2>
         <p className="mt-6 text-white/75 text-lg leading-relaxed max-w-2xl mx-auto">
           &ldquo;Casting all your care upon him; for he careth for you.&rdquo;
           (1 Peter 5:7) Share your request with us, by name or anonymously, and
-          our pastor will bring it before the Lord.
+          Pastor Justin will pray for you.
         </p>
         <div className="mt-10">
           <Link
