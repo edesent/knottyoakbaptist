@@ -52,8 +52,8 @@ export default function DevotionalsPage() {
           </div>
           <p className="eyebrow">Daily Reading</p>
           <h1 className="mt-4 font-serif text-5xl md:text-6xl lg:text-7xl text-ink font-medium leading-[1.05] tracking-tight">
-            A few minutes in the
-            <span className="block italic text-forest-800">Word changes everything.</span>
+            Read your Bible
+            <span className="block italic text-forest-800">every day.</span>
           </h1>
         </header>
 
