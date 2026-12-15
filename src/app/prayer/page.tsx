@@ -27,10 +27,10 @@ export default function PrayerPage() {
               <span className="italic text-forest-800"> made known.</span>
             </h1>
             <p className="mt-8 text-lg text-ink-body leading-relaxed max-w-2xl mx-auto">
-              Whatever you are carrying, you do not have to carry it alone. Share
-              your request below, by name or anonymously, and Pastor Justin will
-              bring it before the Lord. You decide whether it stays private or
-              gets shared with the church family.
+              You don&rsquo;t have to handle this alone. Tell us what&rsquo;s
+              going on, with your name or without it, and Pastor Justin will pray
+              for you. You decide if it stays private or if the church can pray
+              too.
             </p>
           </header>
 
