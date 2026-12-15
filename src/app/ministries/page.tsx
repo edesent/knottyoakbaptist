@@ -52,7 +52,7 @@ const ministries: Ministry[] = [
     highlights: [
       {
         label: "Teen Camp",
-        value: "June 22 to 26, 2026",
+        value: "Every June",
         note: "For more information, go to the website.",
         links: [
           { label: "New England Baptist Teen Camp", href: "https://www.nebtc.org/" },
