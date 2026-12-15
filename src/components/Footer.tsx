@@ -75,7 +75,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="eyebrow text-brass-light mb-3">Gather</p>
+            <p className="eyebrow text-brass-light mb-3">Service Times</p>
             <ul className="space-y-1.5 text-forest-100/80">
               {site.services.map((s) => (
                 <li key={s.label} className="flex justify-between gap-3">
