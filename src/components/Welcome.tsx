@@ -46,7 +46,7 @@ export default function Welcome() {
                 watched them, the more I could see they were real. Nobody was
                 putting on a show. That made me take what they believed
                 seriously, and I wanted what they had. That&rsquo;s how I came
-                to Jesus. It changed everything for me, and now I get to pastor
+                to Jesus. He changed everything for me, and now I get to pastor
                 the same church that loved me.
               </p>
               <p>
