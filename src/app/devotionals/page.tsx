@@ -14,7 +14,7 @@ const devotionals = [
   {
     name: "Daily Light on the Daily Path",
     description:
-      "Nothing but scripture. Morning and evening readings grouped around a theme for every day of the year. No commentary, no opinion — just the Word of God speaking for itself. This one has been in print since 1875 for good reason.",
+      "Nothing but scripture. Morning and evening readings grouped around a theme for every day of the year. No commentary, no opinion. Just the Word of God speaking for itself. This one has been in print since 1875 for good reason.",
     url: "https://www.dailylight.org",
     label: "Read Today's Reading",
   },
