@@ -87,7 +87,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="eyebrow text-brass-light mb-3">Explore</p>
+            <p className="eyebrow text-brass-light mb-3">Pages</p>
             <ul className="space-y-1.5">
               <li><Link href="/ministries" className="text-forest-100/80 hover:text-brass-light transition-colors">Ministries</Link></li>
               <li><Link href="/sermons" className="text-forest-100/80 hover:text-brass-light transition-colors">Sermons</Link></li>
