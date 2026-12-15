@@ -76,9 +76,9 @@ export default function MissionPage() {
                 </p>
                 <p>
                   We are an Independent Baptist church, unaffiliated with any
-                  denomination or governing body beyond our local congregation,
-                  devoted to the preaching of the Word, the observance of the
-                  ordinances, and the building up of the saints.
+                  denomination or governing body beyond our local congregation.
+                  We&rsquo;re here to preach the Bible, baptize, take the
+                  Lord&rsquo;s Supper together, and help believers grow.
                 </p>
                 <p className="pull-quote text-2xl text-forest-800 border-l-2 border-brass/60 pl-6 mt-8">
                   &ldquo;Study to shew thyself approved unto God, a workman that
