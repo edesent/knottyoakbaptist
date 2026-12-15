@@ -116,7 +116,7 @@ const articles: Article[] = [
         refs: "Acts 13:1-4, 15:19-31, 20:28; Rom. 16:1, 4; 1 Cor. 3:9, 5:4-7, 13; 1 Peter 5:1-4",
       },
       {
-        body: "We recognize water baptism and the Lord's Supper as the Scriptural ordinance of obedience for the church.",
+        body: "We recognize water baptism and the Lord's Supper as the Scriptural ordinances of obedience for the church.",
         refs: "Matt. 28:19-20; Acts 2:41-44, 18:18; 1 Cor. 11:23-26",
       },
     ],
