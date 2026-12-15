@@ -36,10 +36,10 @@ function CandleIcon(props: React.SVGProps<SVGSVGElement>) {
 
 const icons = [BookIcon, SunIcon, MoonIcon, CandleIcon] as const;
 const blurbs = [
-  "Small-group teaching for every age, around an open Bible.",
+  "Bible classes for every age, kids through adults.",
   "Worship together, hymns, spiritual songs, prayer, and preaching from God's Word.",
-  "A quieter Sunday evening service to close the Lord's Day well.",
-  "A time in the middle of the week to make His house a house of prayer.",
+  "Sunday night service with singing, prayer, and preaching.",
+  "We open the Bible and pray together in the middle of the week.",
 ];
 
 export default function ServiceTimes() {
