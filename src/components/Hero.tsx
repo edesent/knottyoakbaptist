@@ -42,14 +42,17 @@ export default function Hero() {
       {/* Content — asymmetric, anchored bottom-left on desktop */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-10 flex flex-col justify-end pb-20 md:pb-28 pt-32">
         <div className="max-w-3xl">
-          {/* Weather notice: comes down by itself Christmas morning */}
-          {Date.now() < Date.parse("2026-12-25T06:00:00-05:00") && (
-            <div role="alert" className="mb-8 rounded-sm bg-red-700 text-white px-6 py-5 shadow-lg">
-              <p className="font-serif text-2xl md:text-3xl font-semibold leading-tight">
-                Tonight&rsquo;s Candlelight Service Is Canceled
+          {/* Christmas greeting: comes down by itself after Sunday, December 27 */}
+          {Date.now() < Date.parse("2026-12-28T00:00:00-05:00") && (
+            <div className="mb-8 rounded-sm border-2 border-brass bg-forest-900 text-white px-6 py-5 shadow-lg">
+              <p className="font-serif text-3xl md:text-4xl font-semibold leading-tight text-brass-light">
+                Merry Christmas from Knotty Oak!
               </p>
-              <p className="mt-2 text-base md:text-lg">
-                Due to the weather, there will be no candlelight service tonight, Thursday, December 24.
+              <p className="mt-3 font-serif italic text-lg md:text-xl leading-relaxed">
+                &ldquo;Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.&rdquo;
+              </p>
+              <p className="mt-2 text-sm md:text-base font-semibold text-brass-light">
+                Matthew 1:23
               </p>
             </div>
           )}
