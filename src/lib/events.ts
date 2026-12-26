@@ -17,22 +17,6 @@ export type ChurchEvent = {
 export async function getEvents(): Promise<ChurchEvent[]> {
   return [
     {
-      title: "Christmas Concert",
-      when: "Sunday, December 20 · 6:00 PM",
-      dayLabel: "20",
-      dateLabel: "Dec",
-      description:
-        "Come celebrate the birth of our Savior with an evening of Christmas music. Bring the whole family!",
-    },
-    {
-      title: "CANCELED: Christmas Eve Candlelight Service",
-      when: "Thursday, December 24 · Canceled",
-      dayLabel: "24",
-      dateLabel: "Dec",
-      description:
-        "Tonight's candlelight service has been canceled due to the weather.",
-    },
-    {
       title: "New Year's Eve Prayer Meeting",
       when: "Thursday, December 31 · 6:00 PM",
       dayLabel: "31",
