@@ -42,21 +42,6 @@ export default function Hero() {
       {/* Content — asymmetric, anchored bottom-left on desktop */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-10 flex flex-col justify-end pb-20 md:pb-28 pt-32">
         <div className="max-w-3xl">
-          {/* Christmas greeting: comes down by itself after Sunday, December 27 */}
-          {Date.now() < Date.parse("2026-12-28T00:00:00-05:00") && (
-            <div className="mb-8 rounded-sm border-2 border-brass bg-forest-900 text-white px-6 py-5 shadow-lg">
-              <p className="font-serif text-3xl md:text-4xl font-semibold leading-tight text-brass-light">
-                Merry Christmas from Knotty Oak!
-              </p>
-              <p className="mt-3 font-serif italic text-lg md:text-xl leading-relaxed">
-                &ldquo;Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.&rdquo;
-              </p>
-              <p className="mt-2 text-sm md:text-base font-semibold text-brass-light">
-                Matthew 1:23
-              </p>
-            </div>
-          )}
-
           <p className="rise-in delay-100 text-brass-light text-xs md:text-sm font-semibold tracking-[0.32em] uppercase">
             Coventry, Rhode Island · Est. 1840
           </p>
