@@ -17,12 +17,12 @@ export type ChurchEvent = {
 export async function getEvents(): Promise<ChurchEvent[]> {
   return [
     {
-      title: "New Year's Eve Prayer Meeting",
-      when: "Thursday, December 31 · 6:00 PM",
-      dayLabel: "31",
-      dateLabel: "Dec",
+      title: "Vision Sunday, Communion & Love Feast",
+      when: "This Sunday, January 3",
+      dayLabel: "3",
+      dateLabel: "Jan",
       description:
-        "Come pray in the new year with us. After we pray together, stay for food, fellowship, and games for the whole family!",
+        "Start the new year with us! It's Vision Sunday. We'll also take Communion together and share a Love Feast. Come and bring your family!",
     },
     {
       title: "Men's Bible Study",
