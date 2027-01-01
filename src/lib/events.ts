@@ -22,7 +22,7 @@ export async function getEvents(): Promise<ChurchEvent[]> {
       dayLabel: "3",
       dateLabel: "Jan",
       description:
-        "Start the new year with us! It's Vision Sunday. We'll also take Communion together and share a Love Feast. Come and bring your family!",
+        "Start the new year with us! It's Vision Sunday. We'll also take Communion together, then stay after church for our Love Feast. Please bring a dish or dessert to share, and bring your family!",
     },
     {
       title: "Men's Bible Study",
